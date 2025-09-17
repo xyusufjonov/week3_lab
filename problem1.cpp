@@ -1,0 +1,14 @@
+#include <iostream>
+using namespace std;
+int main() {
+    int intNumber = 10;
+    float floatNumber = 3.1415;
+    double doubleNumber =45.1234;
+    bool boolean = true;
+    char charName = 'A';
+    cout<<"Value of Integer is " << intNumber << " Size is " << sizeof(intNumber)<<endl;
+    cout<<"Value of Float is " << floatNumber << " Size is " <<sizeof(floatNumber)<<endl;
+    cout<<"Value of Double is " << doubleNumber<< " Size is " <<sizeof(doubleNumber)<<endl;
+    cout<<"Value of Bool is " << intNumber << " Size is " << sizeof(boolean)<<endl;
+    cout<<"The Value of Char is "<< charName<< " Size is " << sizeof(charName)<<endl;
+    }

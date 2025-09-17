@@ -1,0 +1,7 @@
+#include <iostream>
+using namespace std;
+int main() {
+     cout << "\"I'm standing\" on the edge of some crazy cliff. \n What I have to do, I have to catch everybody\\ \nif they start to go the cliff-I mean\\ \n \\if they\'re running and they don\'t look \n where they\'re going I have to come out \n from somewhere and \t catch them.";
+
+     return 0;
+}
